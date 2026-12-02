@@ -25,3 +25,13 @@ Alex Piccini,Tom Tom,1;Minimal;Organic & Percus;E3_Mid_Groove;Tool;Ctx_Clubbing
 ,Mladen Tomic Tangas MKT 008,1;Tech-House;Organic & Percus;E3_Mid_Groove;Tool;Ctx_Clubbing
 Denis Horvat,Next Train To Paris (Original Mix).wmv,1;Deep House;Dub & Deep;E2_Warmup;Bridge;Ctx_Listening_Aperitivo
 Junior Garcia,Hot (Remix By Andres Gil),1;Tech-House;Soul & Funk;E3_Mid_Groove;Chugg/Roller;Ctx_Clubbing
+Reset Robot,Plaque (Original Mix) [TRUESOUL],1;Tech-House;Organic & Percus|Dub & Deep;E4_Peak_Time;Chugg/Roller;Ctx_Afterhour
+Re-UP,Freedom Seed,1;Tech-House;Organic & Percus|Dub & Deep;E4_Peak_Time;Tool|Vocal|Chugg/Roller;Ctx_Afterhour
+Rickzor & Rumme,Love,1;Tech-House;Dub & Deep;E4_Peak_Time;Chugg/Roller|Tool;Ctx_Afterhour
+Sian,Dangerous Liaisons,1;Techno;Clicks & Pops;E4_Peak_Time;Chugg/Roller|Tool;Ctx_Clubbing
+Sleeparchive,Research,1;Techno;Clicks & Pops;E4_Peak_Time;Chugg/Roller|Tool;Ctx_Clubbing
+Souki,Hausmeister Gordon (Lazy Mouth Rmx),1;Techno;Clicks & Pops;E2_Warmup;Chugg/Roller|Tool;Ctx_Clubbing
+Stacey Pullen,I'm Coming,1;Tech-House;Clicks & Pops;E3_Mid_Groove;Chugg/Roller|Tool;Ctx_Clubbing
+X-Press 2,Muzik Xpress,1;House;Soul & Funk;E4_Peak_Time;Vocal|Chugg/Roller;Ctx_Afterhour
+Zeitgeist,Jazz Snake,1;Tech-House;Soul & Funk;E4_Peak_Time;Chugg/Roller;Ctx_Clubbing
+Ray Okpara,Brainows (Original mix),1;House;Organic & Percus;E3_Mid_Groove;Chugg/Roller|Tool;Ctx_Clubbing
