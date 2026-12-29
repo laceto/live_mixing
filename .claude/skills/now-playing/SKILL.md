@@ -12,7 +12,7 @@ track to `data/now_playing.txt`, use `now-playing-log`. Not DJUCED's decks (that
 ## Steps
 
 1. Run the snippet below with `python` (the `live_mixing` package is editable-installed on this
-   machine; if `import live_mixing` fails, `pip install -e C:/Users/l_ace/Desktop/projects/live_mixing`).
+   machine; if `import live_mixing` fails, `pip install -e ~/Desktop/projects/live_mixing`).
 2. Answer from that output only — never from an earlier check, since the track changes. Lead with
    the session whose status is `Playing`; mention paused sessions briefly (e.g. a paused Edge tab).
 3. Optionally say whether the playing track is already in `data/now_playing.txt`, and offer to add

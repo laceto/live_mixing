@@ -7,7 +7,7 @@ description: "Append the track(s) the Windows media player is currently playing 
 
 Appends whatever Windows' media player (Media Player, Spotify, Edge tabs... anything that publishes
 to the system media controls) is **currently playing** to
-`C:/Users/l_ace/Desktop/projects/live_mixing/data/now_playing.txt`, one line per track:
+`~/Desktop/projects/live_mixing/data/now_playing.txt`, one line per track:
 
 ```
 Artist,Title,1;Genre;Texture;Energy;Role;Context
@@ -77,7 +77,7 @@ that context.
 5. Don't commit or push the file unless asked.
 
 The `live_mixing` package is editable-installed on this machine; if `import live_mixing` fails,
-`pip install -e C:/Users/l_ace/Desktop/projects/live_mixing`.
+`pip install -e ~/Desktop/projects/live_mixing`.
 
 ### A. What's playing
 
@@ -86,7 +86,7 @@ from pathlib import Path
 
 import live_mixing as lm
 
-path = Path("C:/Users/l_ace/Desktop/projects/live_mixing/data/now_playing.txt")
+path = (Path.home() / "Desktop/projects/live_mixing/data/now_playing.txt")
 existing = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
 # Duplicate key = "Artist,Title" (ignores the count and tags), so old untagged lines still match.
 logged = {line.split(";", 1)[0].rsplit(",", 1)[0] for line in existing if line.strip()}
@@ -106,7 +106,7 @@ from pathlib import Path
 
 import live_mixing as lm
 
-path = Path("C:/Users/l_ace/Desktop/projects/live_mixing/data/now_playing.txt")
+path = (Path.home() / "Desktop/projects/live_mixing/data/now_playing.txt")
 tracks = [
     # (artist, title, genre, texture, energy, role, context) — fill in from step A + step 2
     ("Artist", "Title", "Minimal", "Clicks & Pops", "E3_Mid_Groove", "Tool", "Ctx_Clubbing"),

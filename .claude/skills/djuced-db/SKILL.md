@@ -8,7 +8,7 @@ description: "Read, query, and write a DJUCED DJ software SQLite database (djuce
 **Source:** https://github.com/laceto/live_mixing
 **Install (inside the `live_mixing` repo):** already editable-installed (`pip install -e .`)
 **Install (from another project, on this machine):**
-`pip install -e C:/Users/l_ace/Desktop/projects/live_mixing` or
+`pip install -e ~/Desktop/projects/live_mixing` or
 `pip install git+https://github.com/laceto/live_mixing.git`
 
 Single third-party dependency: `pandas`. All logic lives in one module,

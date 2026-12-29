@@ -17,3 +17,9 @@ venv/
 *.egg-info/
 build/
 dist/
+
+# files holding absolute local paths: keep on disk, never commit
+*.m3u8
+*.wpl
+play_log/
+data/playlist_peak_full.xlsx
